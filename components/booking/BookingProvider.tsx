@@ -131,20 +131,38 @@ function BookingModal({
     setStatusMessage("");
     setWhatsappFallbackUrl(null);
 
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+    if (!accessKey) {
+      // Env var not set — fall straight back to WhatsApp
+      const whatsappUrl = buildWhatsAppUrl(buildFallbackMessage());
+      setStatus("error");
+      setStatusMessage(
+        "Email form is not configured right now. Please use WhatsApp below to send your enquiry.",
+      );
+      setWhatsappFallbackUrl(whatsappUrl);
+      trackEvent("contact_form_submit", { event_type: eventType, method: "whatsapp_fallback" });
+      return;
+    }
+
+    // Submit directly to Web3Forms from the browser. The user's browser
+    // solves Cloudflare's bot challenge, which a serverless fetch cannot.
+    const formData = new FormData();
+    formData.append("access_key", accessKey);
+    formData.append("subject", `New booking enquiry from ${name || "Website"}`);
+    formData.append("from_name", "SV Studios Website");
+    formData.append("name", name);
+    formData.append("email", email);
+    formData.append("phone", phone);
+    formData.append("event_type", eventType);
+    if (eventDate) formData.append("event_date", eventDate);
+    formData.append("number_of_sessions", sessions);
+    if (packageId) formData.append("package_of_interest", packageId);
+    if (message) formData.append("message", message);
+
     try {
-      const response = await fetch("/api/enquiry", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name,
-          email,
-          phone,
-          eventType,
-          eventDate,
-          sessions,
-          packageId,
-          message,
-        }),
+        body: formData,
       });
       const data = (await response.json()) as { success?: boolean; message?: string };
 
@@ -160,7 +178,7 @@ function BookingModal({
         return;
       }
 
-      // Server returned an error (e.g. email not configured) — fall back to WhatsApp
+      // Web3Forms returned a non-success — fall back to WhatsApp
       const whatsappUrl = buildWhatsAppUrl(buildFallbackMessage());
       setStatus("error");
       setStatusMessage(
