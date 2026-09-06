@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Cormorant_Garamond, Dancing_Script, Manrope } from "next/font/google";
 import "./globals.css";
 import { BookingProvider } from "@/components/booking/BookingProvider";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
+
+const GA_ID = "G-585D9JS0X4";
+const SITE_URL = "https://svstudios.co.in";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -28,7 +32,7 @@ const script = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://svstudios.example.com"),
+  metadataBase: new URL(SITE_URL),
   title: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
   description:
     "SV Studios offers wedding photography, videography, candid photography, drone coverage and premium wedding albums in Avadi, Chennai.",
@@ -43,6 +47,7 @@ export const metadata: Metadata = {
     "birthday photography Avadi",
     "engagement photography Chennai",
     "SV Studios",
+    "photographer near me Chennai",
   ],
   alternates: {
     canonical: "/",
@@ -61,6 +66,7 @@ export const metadata: Metadata = {
       "Wedding photography, videography, candid coverage, drone shots and premium albums in Avadi, Chennai.",
     type: "website",
     locale: "en_IN",
+    url: SITE_URL,
     siteName: "SV Studios",
     images: [
       {
@@ -81,24 +87,77 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  verification: {
+    google: "G-585D9JS0X4",
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: "SV Studios",
-  description: "Wedding photography and videography studio in Avadi, Chennai.",
-  telephone: "+91 88387 52277",
-  priceRange: "₹₹",
-  image: "/images/hero/wedding-couple-01.png",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "K Block, Mahindra Happinest, Paruthipattu",
-    addressLocality: "Avadi",
-    addressRegion: "Tamil Nadu",
-    addressCountry: "IN",
-  },
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "SV Studios",
+      url: SITE_URL,
+      description:
+        "SV Studios offers wedding photography, videography, candid photography, drone coverage and premium wedding albums in Avadi, Chennai.",
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": `${SITE_URL}/#business`,
+      name: "SV Studios",
+      description: "Wedding photography and videography studio in Avadi, Chennai.",
+      url: SITE_URL,
+      telephone: "+91 88387 52277",
+      priceRange: "₹₹",
+      image: `${SITE_URL}/images/hero/wedding-couple-01.png`,
+      logo: `${SITE_URL}/images/favicon.png`,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "K Block, Mahindra Happinest, Paruthipattu",
+        addressLocality: "Avadi",
+        addressRegion: "Tamil Nadu",
+        addressCountry: "IN",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 13.1143,
+        longitude: 80.1013,
+      },
+      areaServed: "Avadi",
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday",
+          ],
+          opens: "09:00",
+          closes: "21:00",
+        },
+      ],
+      sameAs: [
+        "http://instagram.com/svstudios3",
+        "https://www.facebook.com/svstudios3",
+        "https://www.youtube.com/@svstudios3",
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -112,6 +171,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="gtag-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_ID}', { 'anonymize_ip': true });
+          `}
+        </Script>
       </head>
       <body className="font-sans">
         <BookingProvider>{children}</BookingProvider>
