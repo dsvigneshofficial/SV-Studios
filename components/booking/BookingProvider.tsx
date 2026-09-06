@@ -128,24 +128,20 @@ function BookingModal({
     setStatus("sending");
     setStatusMessage("");
 
-    const formData = new FormData();
-    formData.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "");
-    formData.append("subject", `New booking enquiry from ${name || "Website"}`);
-    formData.append("from_name", "SV Studios Website");
-    formData.append("name", name);
-    formData.append("email", email);
-    formData.append("phone", phone);
-    formData.append("event_type", eventType);
-    if (eventDate) formData.append("event_date", eventDate);
-    formData.append("number_of_sessions", sessions);
-    if (packageId) formData.append("package_of_interest", packageId);
-    if (message) formData.append("message", message);
-    formData.append("botcheck", "");
-
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch("/api/enquiry", {
         method: "POST",
-        body: formData,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          phone,
+          eventType,
+          eventDate,
+          sessions,
+          packageId,
+          message,
+        }),
       });
       const data = (await response.json()) as { success?: boolean; message?: string };
 
