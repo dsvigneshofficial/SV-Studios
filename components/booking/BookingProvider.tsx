@@ -129,7 +129,7 @@ function BookingModal({
     setStatusMessage("");
 
     const formData = new FormData();
-    formData.append("access_key", "f44529b5-9ef1-412f-ac8e-3e5d02a2dd2c");
+    formData.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "");
     formData.append("subject", `New booking enquiry from ${name || "Website"}`);
     formData.append("from_name", "SV Studios Website");
     formData.append("name", name);
