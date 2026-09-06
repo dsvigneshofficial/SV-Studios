@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Dancing_Script, Manrope } from "next/font/google";
 import "./globals.css";
 import { BookingProvider } from "@/components/booking/BookingProvider";
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -105,6 +107,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="font-sans">
         <BookingProvider>{children}</BookingProvider>
+        <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   );
