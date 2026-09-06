@@ -8,6 +8,7 @@ import { packages } from "@/data/packages";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { trackEvent } from "@/lib/analytics";
 import { site } from "@/lib/site";
+import { WhatsAppIcon } from "@/components/icons";
 
 const eventTypes = [
   "Wedding",
@@ -118,6 +119,7 @@ function BookingModal({
 
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [statusMessage, setStatusMessage] = useState("");
+  const [whatsappFallbackUrl, setWhatsappFallbackUrl] = useState<string | null>(null);
 
   useEffect(() => {
     trackEvent("contact_form_start", { source: "booking_modal" });
@@ -127,6 +129,7 @@ function BookingModal({
     e.preventDefault();
     setStatus("sending");
     setStatusMessage("");
+    setWhatsappFallbackUrl(null);
 
     try {
       const response = await fetch("/api/enquiry", {
@@ -154,18 +157,43 @@ function BookingModal({
           "Thank you! Your enquiry has been sent. We'll get back to you within a few hours.",
         );
         setTimeout(() => onClose(), 2400);
-      } else {
-        setStatus("error");
-        setStatusMessage(
-          data.message || "Something went wrong. Please try again or WhatsApp us.",
-        );
+        return;
       }
-    } catch {
+
+      // Server returned an error (e.g. email not configured) — fall back to WhatsApp
+      const whatsappUrl = buildWhatsAppUrl(buildFallbackMessage());
       setStatus("error");
       setStatusMessage(
-        "Network error. Please try again, or reach us on WhatsApp / phone.",
+        data.message
+          ? `${data.message} — sending via WhatsApp instead.`
+          : "We couldn't send the form — please use WhatsApp below.",
       );
+      setWhatsappFallbackUrl(whatsappUrl);
+    } catch {
+      // Network error — fall back to WhatsApp
+      const whatsappUrl = buildWhatsAppUrl(buildFallbackMessage());
+      setStatus("error");
+      setStatusMessage(
+        "Network error. Please use WhatsApp below to send your enquiry.",
+      );
+      setWhatsappFallbackUrl(whatsappUrl);
     }
+  };
+
+  const buildFallbackMessage = (): string => {
+    const lines = [
+      "Hi SV Studios! I'd like to book your photography service.",
+      "",
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Phone: ${phone}`,
+      `Event Type: ${eventType}`,
+      eventDate ? `Event Date: ${eventDate}` : null,
+      `Number of Sessions: ${sessions}`,
+      packageId ? `Package of Interest: ${packageId}` : null,
+      message ? `Message: ${message}` : null,
+    ].filter((l): l is string => l !== null);
+    return lines.join("\n");
   };
 
   return (
@@ -344,6 +372,17 @@ function BookingModal({
               >
                 {statusMessage}
               </p>
+            )}
+            {status === "error" && whatsappFallbackUrl && (
+              <a
+                href={whatsappFallbackUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1ebe57]"
+              >
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
+                Send via WhatsApp instead
+              </a>
             )}
             <p className="text-center text-xs text-sv-muted">
               Prefer to talk?{" "}
