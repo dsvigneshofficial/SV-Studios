@@ -47,6 +47,14 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: [
+      { url: "/images/favicon.ico", sizes: "any" },
+      { url: "/images/favicon.png", type: "image/png", sizes: "512x512" },
+      { url: "/images/favicon.jpg", type: "image/jpeg" },
+    ],
+    apple: [{ url: "/images/favicon.png", sizes: "512x512", type: "image/png" }],
+  },
   openGraph: {
     title: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
     description:
