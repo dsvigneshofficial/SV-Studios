@@ -108,6 +108,24 @@ export const galleryImages: GalleryImage[] = [
     width: 1536,
     height: 1024,
   },
+  {
+    id: "prewedding-03",
+    src: "/images/gallery/gallery-12.png",
+    alt: "Pre-wedding photoshoot portrait of the couple",
+    category: "Pre-Wedding",
+    aspect: "2 / 3",
+    width: 1024,
+    height: 1536,
+  },
+  {
+    id: "prewedding-04",
+    src: "/images/gallery/gallery-13.png",
+    alt: "Pre-wedding couple photograph with romantic mood",
+    category: "Pre-Wedding",
+    aspect: "2 / 3",
+    width: 1024,
+    height: 1536,
+  },
 ];
 
 export const galleryCategories = [
