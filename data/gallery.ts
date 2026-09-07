@@ -55,10 +55,10 @@ export const galleryImages: GalleryImage[] = [
     height: 1403,
   },
   {
-    id: "birthday-01",
+    id: "wedding-04",
     src: "/images/gallery/gallery-06.png",
-    alt: "Birthday celebration photography coverage",
-    category: "Birthday",
+    alt: "Beautiful bride portrait captured by SV Studios",
+    category: "Wedding",
     aspect: "2 / 3",
     width: 1024,
     height: 1536,
@@ -81,6 +81,33 @@ export const galleryImages: GalleryImage[] = [
     width: 1122,
     height: 1402,
   },
+  {
+    id: "wedding-05",
+    src: "/images/gallery/gallery-09.png",
+    alt: "Beautiful bride in an elegant wedding portrait",
+    category: "Wedding",
+    aspect: "3 / 2",
+    width: 1536,
+    height: 1024,
+  },
+  {
+    id: "prewedding-02",
+    src: "/images/gallery/gallery-10.png",
+    alt: "Pre-wedding photoshoot frame of the couple",
+    category: "Pre-Wedding",
+    aspect: "3 / 2",
+    width: 1536,
+    height: 1024,
+  },
+  {
+    id: "wedding-06",
+    src: "/images/gallery/gallery-11.png",
+    alt: "Beautiful bride portrait with soft light",
+    category: "Wedding",
+    aspect: "3 / 2",
+    width: 1536,
+    height: 1024,
+  },
 ];
 
 export const galleryCategories = [
@@ -89,5 +116,4 @@ export const galleryCategories = [
   "Reception",
   "Engagement",
   "Pre-Wedding",
-  "Birthday",
 ] as const;
