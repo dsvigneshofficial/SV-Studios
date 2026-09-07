@@ -79,11 +79,10 @@ export default function Gallery() {
           </div>
         </Reveal>
 
-        <motion.div layout className="mt-12 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+        <div className="mt-12 columns-2 gap-3 sm:columns-3 sm:gap-5 xl:columns-4 xl:gap-6">
           <AnimatePresence mode="popLayout">
             {images.map((img, i) => (
               <motion.button
-                layout
                 key={`${activeFilter}-${img.id}`}
                 type="button"
                 role="button"
@@ -96,16 +95,15 @@ export default function Gallery() {
                 animate={reduce ? { opacity: 1 } : { opacity: 1, y: 0 }}
                 exit={reduce ? { opacity: 1 } : { opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                className={`group relative overflow-hidden rounded-[16px] text-left ${
-                  i % 5 === 0 ? "row-span-2" : ""
-                }`}
+                className="group relative mb-3 w-full break-inside-avoid overflow-hidden rounded-[16px] text-left sm:mb-5"
+                style={{ aspectRatio: img.aspect }}
               >
                 <Image
                   src={img.src}
                   alt={img.alt}
-                  width={1672}
-                  height={941}
-                  sizes="(max-width: 768px) 45vw, 30vw"
+                  width={img.width}
+                  height={img.height}
+                  sizes="(max-width: 639px) 48vw, (max-width: 1023px) 31vw, 24vw"
                   className="h-full w-full object-cover transition-transform duration-[1100ms] ease-out group-hover:scale-[1.06]"
                 />
                 <div
@@ -119,7 +117,7 @@ export default function Gallery() {
               </motion.button>
             ))}
           </AnimatePresence>
-        </motion.div>
+        </div>
       </div>
 
       <AnimatePresence>
@@ -178,8 +176,8 @@ export default function Gallery() {
                 <Image
                   src={images[lightboxIndex].src}
                   alt={images[lightboxIndex].alt}
-                  width={1672}
-                  height={941}
+                  width={images[lightboxIndex].width}
+                  height={images[lightboxIndex].height}
                   sizes="90vw"
                   className="max-h-[80dvh] w-auto object-contain"
                 />
