@@ -54,7 +54,7 @@ export default function Header() {
     >
       <div className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between gap-4 px-5 sm:px-8">
         <a
-          href="#home"
+          href="/"
           aria-label="SV Studios home"
           className="flex shrink-0 items-center"
         >
@@ -75,7 +75,7 @@ export default function Header() {
               key={item.href}
               href={item.href}
               className={`text-[15px] font-semibold tracking-wide transition-colors ${
-                active === item.href.slice(1)
+                active === item.href.split("#")[1]
                   ? "text-sv-orange"
                   : "text-sv-charcoal hover:text-sv-orange"
               }`}

@@ -26,7 +26,14 @@ export default function Packages() {
 
         <Reveal delay={0.2} className="mt-12 text-center">
           <p className="text-base text-sv-text">
-            Not sure which one fits?{" "}
+            See single session, Luxury and Royal prices on our{" "}
+            <a
+              href="/packages"
+              className="font-semibold text-sv-orange underline-offset-4 hover:underline"
+            >
+              full packages page
+            </a>
+            . Not sure which one fits?{" "}
             <a
               href="#contact"
               className="font-semibold text-sv-orange underline-offset-4 hover:underline"
