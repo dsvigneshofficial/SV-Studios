@@ -46,6 +46,20 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              {[
+                { label: "Packages & Prices", href: "/packages" },
+                { label: "Wedding Photography Avadi", href: "/wedding-photography-avadi" },
+                { label: "Candid Photography Chennai", href: "/candid-wedding-photography-chennai" },
+              ].map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-sv-cream/70 transition-colors hover:text-sv-orange"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </nav>
 
