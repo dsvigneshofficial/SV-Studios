@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "Candid Wedding Photographer in Chennai | SV Studios",
     description:
       "Real reactions, not stiff poses. Candid photo and video in Chennai from ₹59,500.",
-    url: "https://svstudios.co.in/candid-wedding-photography-chennai",
+    url: "https://www.svstudios.co.in/candid-wedding-photography-chennai",
     type: "website",
   },
 };

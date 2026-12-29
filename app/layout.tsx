@@ -7,7 +7,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 
 const GA_ID = "G-585D9JS0X4";
-const SITE_URL = "https://svstudios.co.in";
+const SITE_URL = "https://www.svstudios.co.in";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
   description:
-    "SV Studios offers wedding photography, videography, candid photography, drone coverage and premium wedding albums in Avadi, Chennai.",
+    "Wedding photography and videography in Avadi, Chennai. Two-session packages from ₹27,500, Classic ₹46,500. Photos in 2 days, album in 15 days. Check your date on WhatsApp.",
   keywords: [
     "wedding photography Avadi",
     "wedding photographer Avadi",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
     description:
-      "Wedding photography, videography, candid coverage, drone shots and premium albums in Avadi, Chennai.",
+      "Two-session packages from ₹27,500, Classic ₹46,500. Photos in 2 days, album in 15 days. Avadi, Chennai.",
     type: "website",
     locale: "en_IN",
     url: SITE_URL,
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
     description:
-      "Wedding photography, videography, candid coverage, drone shots and premium albums in Avadi, Chennai.",
+      "Two-session packages from ₹27,500, Classic ₹46,500. Photos in 2 days, album in 15 days. Avadi, Chennai.",
     images: ["/images/hero/wedding-couple-01.png"],
   },
   robots: {
@@ -134,7 +134,42 @@ const jsonLd = {
         latitude: 13.1143,
         longitude: 80.1013,
       },
-      areaServed: "Avadi",
+      areaServed: [
+        "Avadi",
+        "Ambattur",
+        "Thirumullaivoyal",
+        "Pattabiram",
+        "Poonamallee",
+        "Chennai",
+      ],
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.8",
+        reviewCount: "37",
+      },
+      makesOffer: [
+        {
+          "@type": "Offer",
+          name: "Classic Wedding Package - 2 Sessions",
+          price: "46500",
+          priceCurrency: "INR",
+          url: `${SITE_URL}/packages`,
+        },
+        {
+          "@type": "Offer",
+          name: "Essential Wedding Package - 2 Sessions",
+          price: "27500",
+          priceCurrency: "INR",
+          url: `${SITE_URL}/packages`,
+        },
+        {
+          "@type": "Offer",
+          name: "Premium Wedding Package - 2 Sessions",
+          price: "105000",
+          priceCurrency: "INR",
+          url: `${SITE_URL}/packages`,
+        },
+      ],
       openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",

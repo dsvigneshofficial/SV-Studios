@@ -70,7 +70,7 @@ export default function Testimonials() {
       <div className="absolute inset-0 z-0" aria-hidden="true">
         <Image
           src="/images/testimonial-background-bg.png"
-          alt=""
+          alt="Happy wedding couple photographed by SV Studios, Avadi Chennai"
           width={1672}
           height={941}
           sizes="100vw"

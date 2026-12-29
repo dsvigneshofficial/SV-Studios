@@ -50,6 +50,8 @@ export default function Footer() {
                 { label: "Packages & Prices", href: "/packages" },
                 { label: "Wedding Photography Avadi", href: "/wedding-photography-avadi" },
                 { label: "Candid Photography Chennai", href: "/candid-wedding-photography-chennai" },
+                { label: "Wedding Photographer Ambattur", href: "/wedding-photographer-ambattur" },
+                { label: "Wedding Photographer Pattabiram", href: "/wedding-photographer-pattabiram" },
               ].map((item) => (
                 <li key={item.href}>
                   <a

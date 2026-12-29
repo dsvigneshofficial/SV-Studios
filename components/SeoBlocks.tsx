@@ -132,6 +132,8 @@ export function InternalLinks() {
     { href: "/packages", label: "Wedding packages and prices" },
     { href: "/wedding-photography-avadi", label: "Wedding photography in Avadi" },
     { href: "/candid-wedding-photography-chennai", label: "Candid wedding photography in Chennai" },
+    { href: "/wedding-photographer-ambattur", label: "Wedding photographer in Ambattur" },
+    { href: "/wedding-photographer-pattabiram", label: "Wedding photographer in Pattabiram" },
   ];
   return (
     <section className="bg-sv-beige py-14">

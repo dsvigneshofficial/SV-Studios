@@ -21,7 +21,7 @@ export default function Services() {
       <div className="absolute inset-0 z-0" aria-hidden="true">
         <Image
           src="/images/service-page-bg.png"
-          alt=""
+          alt="Wedding photography, videography, candid and drone coverage services in Chennai"
           width={2079}
           height={756}
           sizes="100vw"
