@@ -31,7 +31,7 @@ export default function About() {
       <div className="absolute inset-0 z-0" aria-hidden="true">
         <Image
           src="/images/about.png"
-          alt=""
+          alt="SV Studios wedding photography team at work in Avadi, Chennai"
           width={2078}
           height={757}
           sizes="100vw"

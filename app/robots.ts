@@ -27,7 +27,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://svstudios.co.in/sitemap.xml",
-    host: "https://svstudios.co.in",
+    sitemap: "https://www.svstudios.co.in/sitemap.xml",
+    host: "https://www.svstudios.co.in",
   };
 }

@@ -38,7 +38,7 @@ export default function Hero() {
       >
         <Image
           src="/images/hero/wedding-couple-01.png"
-          alt=""
+          alt="Wedding photography in Avadi, Chennai - bride and groom portrait by SV Studios"
           priority
           fill
           sizes="100vw"
@@ -58,7 +58,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           >
-            Your Wedding
+            Wedding Photography in Avadi, Chennai
           </motion.p>
 
           <motion.h1
@@ -90,8 +90,9 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
           >
-            Beautiful moments, heartfelt emotions and forever memories —
-            captured with love.
+            Wedding photography and videography from our studio in Avadi.
+            Two-session packages from ₹27,500. Photos in 2 days, album in
+            15 days after you select.
           </motion.p>
 
           <motion.div

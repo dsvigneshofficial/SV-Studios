@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "Best Wedding Photographer in Avadi | SV Studios",
     description:
       "Wedding photo and video in Avadi, Chennai. 4.8 on Google reviews. Packages from ₹13,500.",
-    url: "https://svstudios.co.in/wedding-photography-avadi",
+    url: "https://www.svstudios.co.in/wedding-photography-avadi",
     type: "website",
   },
 };

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "Wedding Photography Packages in Chennai with Price | SV Studios",
     description:
       "Single session from ₹13,500. Two-session Classic with photo, video and album ₹46,500. Avadi, Chennai.",
-    url: "https://svstudios.co.in/packages",
+    url: "https://www.svstudios.co.in/packages",
     type: "website",
   },
 };
