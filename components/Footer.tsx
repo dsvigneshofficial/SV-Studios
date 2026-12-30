@@ -55,6 +55,10 @@ export default function Footer() {
                 { label: "Wedding Photographer Thirumullaivoyal", href: "/wedding-photographer-thirumullaivoyal" },
                 { label: "Wedding Photographer Poonamallee", href: "/wedding-photographer-poonamallee" },
                 { label: "Wedding Photographer Anna Nagar", href: "/wedding-photographer-anna-nagar" },
+                { label: "Wedding Videography Chennai", href: "/wedding-videography-chennai" },
+                { label: "Pre-Wedding Shoot Chennai", href: "/pre-wedding-shoot-chennai" },
+                { label: "Engagement Photography Avadi", href: "/engagement-photography-avadi" },
+                { label: "Drone Wedding Coverage Chennai", href: "/drone-wedding-coverage-chennai" },
               ].map((item) => (
                 <li key={item.href}>
                   <a

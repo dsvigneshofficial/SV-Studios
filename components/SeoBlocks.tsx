@@ -137,6 +137,10 @@ export function InternalLinks() {
     { href: "/wedding-photographer-thirumullaivoyal", label: "Wedding photographer in Thirumullaivoyal" },
     { href: "/wedding-photographer-poonamallee", label: "Wedding photographer in Poonamallee" },
     { href: "/wedding-photographer-anna-nagar", label: "Wedding photographer in Anna Nagar" },
+    { href: "/wedding-videography-chennai", label: "Wedding videography in Chennai" },
+    { href: "/pre-wedding-shoot-chennai", label: "Pre-wedding shoot in Chennai" },
+    { href: "/engagement-photography-avadi", label: "Engagement photography in Avadi" },
+    { href: "/drone-wedding-coverage-chennai", label: "Drone wedding coverage in Chennai" },
   ];
   return (
     <section className="bg-sv-beige py-14">
@@ -156,5 +160,32 @@ export function InternalLinks() {
         </ul>
       </div>
     </section>
+  );
+}
+
+export function BreadcrumbSchema({ name, path }: { name: string; path: string }) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.svstudios.co.in/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name,
+        item: `https://www.svstudios.co.in${path}`,
+      },
+    ],
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
   );
 }
