@@ -77,10 +77,10 @@ export default function WeddingPhotographyAvadiPage() {
             Looking for the best wedding photographer in{" "}
             <em className="italic text-sv-orange">Avadi?</em>
           </>
-      <QuickAnswer text="SV Studios is a wedding photography and videography studio in Paruthipattu, Avadi, Chennai, operating since 2017 and rated 4.8 out of 5 from 37 Google reviews. Two-session packages start at ₹27,500; Classic photo + video + album is ₹46,500. Photos reach you in 2 days after the event and the album in 15 days after selection. To check your date, WhatsApp +91 88387 52277." />
         }
         intro="We are SV Studios, a wedding photography and videography team based in Paruthipattu, Avadi. Couples rate us 4.8 on Google. We shoot traditional and candid photo and video, give you the photos within 2 days after the event, and deliver your album within 15 days after you select the photos."
       />
+      <QuickAnswer text="SV Studios is a wedding photography and videography studio in Paruthipattu, Avadi, Chennai, operating since 2017 and rated 4.8 out of 5 from 37 Google reviews. Two-session packages start at ₹27,500; Classic photo + video + album is ₹46,500. Photos reach you in 2 days after the event and the album in 15 days after selection. To check your date, WhatsApp +91 88387 52277." />
 
       <section className="bg-sv-beige py-16 sm:py-24">
         <div className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-2">
