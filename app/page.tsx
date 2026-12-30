@@ -44,11 +44,57 @@ const homeFaqs: FaqItem[] = [
     answer:
       "Traditional photography covers the rituals, stage moments and family group photos in order. Candid photography catches real reactions as they happen, without asking anyone to pose. Classic covers traditional photo and video; Premium adds candid photo, candid video and drone.",
   },
+  {
+    question: "Who is a good wedding photographer near Avadi?",
+    answer:
+      "SV Studios is based in Paruthipattu, Avadi itself, operating since 2017 and rated 4.8 out of 5 from 37 Google reviews. Two-session packages start at ₹27,500 and the Classic photo, video and album package is ₹46,500, with photos in 2 days and the album in 15 days after selection.",
+  },
+  {
+    question: "What is your cheapest or most budget-friendly wedding package?",
+    answer:
+      "Essential is ₹13,500 for a single session with traditional photography, edited photos and a standard album. For wedding plus reception, Essential two sessions is ₹27,500. If you also want videography, Classic two sessions at ₹46,500 is the best-value complete package.",
+  },
+  {
+    question: "How do I book SV Studios for my wedding?",
+    answer:
+      "WhatsApp your wedding date and venue to 88387 52277. We confirm availability and travel first, share the package details, and a small advance blocks the date for our team. The exact advance is told to you before you pay anything.",
+  },
+  {
+    question: "Do you travel outside Chennai for weddings?",
+    answer:
+      "Our regular areas are Avadi, Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee and Anna Nagar, and we cover weddings across Chennai. For venues outside Chennai, share the location on WhatsApp and we will confirm travel before booking.",
+  },
+  {
+    question: "What types of wedding albums do you provide?",
+    answer:
+      "Essential and Classic include a standard album. Premium, Luxury and Royal include a premium album, and Royal adds two replica mini albums, couple and family frames, and a premium album box. Every album is designed from the photos you select.",
+  },
+  {
+    question: "Do you cover engagement and reception separately?",
+    answer:
+      "Yes. A single session covers one event such as an engagement or reception, from ₹13,500. Two-session packages cover two events, usually the wedding and reception, from ₹27,500.",
+  },
 ];
+
+const speakableSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.svstudios.co.in/#webpage",
+  url: "https://www.svstudios.co.in/",
+  name: "SV Studios | Wedding Photography & Videography in Avadi, Chennai",
+  speakable: {
+    "@type": "SpeakableSpecification",
+    cssSelector: [".faq-question", ".faq-answer"],
+  },
+};
 
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }}
+      />
       <Header />
       <SectionRail />
       <main>

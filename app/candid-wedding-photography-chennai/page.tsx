@@ -6,6 +6,7 @@ import {
   FaqSection,
   InternalLinks,
   PageHero,
+  QuickAnswer,
   SeoPageShell,
   WhatsAppCta,
   type FaqItem,
@@ -59,6 +60,7 @@ export default function CandidWeddingPhotographyChennaiPage() {
             Candid wedding photography in Chennai,{" "}
             <em className="italic text-sv-orange">without the stiff poses</em>
           </>
+      <QuickAnswer text="SV Studios, based in Avadi, Chennai, provides candid wedding photography and videography together with traditional coverage, so family group photos and unposed moments are both covered. Candid is included in Premium at ₹59,500 for a single session and ₹1,05,000 for two sessions, with drone coverage and a premium album. The studio is rated 4.8 out of 5 from 37 Google reviews; photos are delivered in 2 days and the album in 15 days after selection." />
         }
         intro="The best photo from your wedding will not be the one where everyone stood straight and smiled at the camera. It will be your father wiping his eyes, or your friends losing it during the games. That is what our candid team shoots, across Chennai, from our base in Avadi."
       />

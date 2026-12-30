@@ -68,6 +68,19 @@ export function PageHero({
   );
 }
 
+export function QuickAnswer({ text }: { text: string }) {
+  return (
+    <section className="bg-white py-10">
+      <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+        <div className="rounded-[16px] border border-sv-border bg-sv-cream px-6 py-5">
+          <p className="eyebrow">Quick answer</p>
+          <p className="quick-answer mt-2 leading-relaxed text-sv-text">{text}</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -102,10 +115,10 @@ export function FaqSection({ items }: { items: FaqItem[] }) {
               key={item.question}
               className="group rounded-[16px] border border-sv-border bg-white px-6 py-5 transition-shadow hover:shadow-[0_24px_50px_-35px_rgba(37,37,37,0.45)]"
             >
-              <summary className="cursor-pointer list-none text-base font-bold text-sv-charcoal marker:hidden">
+              <summary className="faq-question cursor-pointer list-none text-base font-bold text-sv-charcoal marker:hidden">
                 {item.question}
               </summary>
-              <p className="mt-3 leading-relaxed text-sv-text">{item.answer}</p>
+              <p className="faq-answer mt-3 leading-relaxed text-sv-text">{item.answer}</p>
             </details>
           ))}
         </div>
