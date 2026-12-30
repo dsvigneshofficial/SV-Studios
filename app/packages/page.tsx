@@ -93,10 +93,10 @@ export default function PackagesPage() {
             Wedding photography packages in Chennai,{" "}
             <em className="italic text-sv-orange">with the price upfront</em>
           </>
-      <QuickAnswer text="SV Studios in Avadi, Chennai offers wedding photography packages from ₹13,500 for a single session and ₹27,500 for two sessions. The most booked package, Classic at ₹46,500, covers traditional photography and videography for two sessions with edited photos, edited video and a standard album. Photos are delivered in 2 days for selection and the album in 15 days after selection. SV Studios is rated 4.8 out of 5 from 37 Google reviews." />
         }
         intro="No 'call for price' games. Single session packages start at ₹13,500. Two sessions, which is what most weddings need, start at ₹27,500. Our Classic package at ₹46,500 covers photo, video and album for both sessions. You get your photos within 2 days after the event and your album within 15 days after you select the photos."
       />
+      <QuickAnswer text="SV Studios in Avadi, Chennai offers wedding photography packages from ₹13,500 for a single session and ₹27,500 for two sessions. The most booked package, Classic at ₹46,500, covers traditional photography and videography for two sessions with edited photos, edited video and a standard album. Photos are delivered in 2 days for selection and the album in 15 days after selection. SV Studios is rated 4.8 out of 5 from 37 Google reviews." />
 
       {packageGroups.map((group, groupIndex) => (
         <section
