@@ -154,6 +154,9 @@ export function InternalLinks() {
     { href: "/pre-wedding-shoot-chennai", label: "Pre-wedding shoot in Chennai" },
     { href: "/engagement-photography-avadi", label: "Engagement photography in Avadi" },
     { href: "/drone-wedding-coverage-chennai", label: "Drone wedding coverage in Chennai" },
+    { href: "/wedding-photography-chennai", label: "Wedding photography in Chennai" },
+    { href: "/wedding-photography-packages-chennai", label: "Wedding photography packages in Chennai" },
+    { href: "/brahmin-wedding-photography-chennai", label: "Brahmin wedding photography in Chennai" },
   ];
   return (
     <section className="bg-sv-beige py-14">

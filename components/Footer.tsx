@@ -60,6 +60,9 @@ export default function Footer() {
                 { label: "Pre-Wedding Shoot Chennai", href: "/pre-wedding-shoot-chennai" },
                 { label: "Engagement Photography Avadi", href: "/engagement-photography-avadi" },
                 { label: "Drone Wedding Coverage Chennai", href: "/drone-wedding-coverage-chennai" },
+                { label: "Wedding Photography Chennai", href: "/wedding-photography-chennai" },
+                { label: "Wedding Packages Chennai", href: "/wedding-photography-packages-chennai" },
+                { label: "Brahmin Wedding Photography", href: "/brahmin-wedding-photography-chennai" },
               ].map((item) => (
                 <li key={item.href}>
                   <a
