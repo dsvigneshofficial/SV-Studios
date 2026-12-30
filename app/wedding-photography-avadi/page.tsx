@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
 import {
+  BreadcrumbSchema,
   FeatureList,
   FaqSection,
   InternalLinks,
@@ -47,11 +48,27 @@ const faqs: FaqItem[] = [
     answer:
       "Yes. That is exactly what the two session packages are for. One team covers both events, so the photos and video look like one story, not two different studios.",
   },
+  {
+    question: "How early should we book a wedding photographer in Avadi?",
+    answer:
+      "Good dates in wedding season go first, especially weekends and muhurtham-heavy months. Send your date on WhatsApp as soon as your hall is fixed. We confirm availability first, and a small advance blocks the date for our team.",
+  },
+  {
+    question: "Do you shoot candid photos along with traditional coverage?",
+    answer:
+      "Yes. Classic covers traditional photo and video for two sessions at ₹46,500. Premium at ₹1,05,000 adds a candid team and drone, so the posed family photos and the unposed moments are both covered.",
+  },
+  {
+    question: "Can we see album samples before booking?",
+    answer:
+      "Yes. We are based in Paruthipattu, Avadi, so you can meet us, see album samples in person and ask questions before paying any advance. Message us on WhatsApp to fix a time.",
+  },
 ];
 
 export default function WeddingPhotographyAvadiPage() {
   return (
     <SeoPageShell>
+      <BreadcrumbSchema name="Wedding Photography in Avadi" path="/wedding-photography-avadi" />
       <PageHero
         eyebrow="Wedding photography in Avadi"
         title={
@@ -117,6 +134,56 @@ export default function WeddingPhotographyAvadiPage() {
               Avadi, Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee and the rest of Chennai.
               If your venue is outside Chennai, send us the location on WhatsApp and we will tell
               you straight whether we can cover it and what travel costs.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+
+      <section className="bg-sv-beige py-16 sm:py-24">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <Reveal>
+            <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
+              Shooting weddings in Avadi, <em className="italic text-sv-orange">week after week</em>
+            </h2>
+            <p className="mt-5 leading-relaxed text-sv-text">
+              Avadi weddings have their own rhythm. Early muhurthams, families arriving from
+              Ambattur, Pattabiram and Thirumullaivoyal, halls along the Chennai-Tiruvallur road
+              filling up fast. Because our studio is in Paruthipattu, we reach these venues early
+              without depending on cross-city traffic. We check the stage lighting, plan where the
+              photo and video cameras will stand, and keep a clear path for the couple's entry
+              before the crowd closes in. That preparation is invisible in the final album, but it
+              is why the important frames are clean.
+            </p>
+            <p className="mt-4 leading-relaxed text-sv-text">
+              Most couples here take our Classic package: traditional photography and{" "}
+              <Link href="/wedding-videography-chennai" className="font-semibold text-sv-orange hover:underline">
+                videography
+              </Link>{" "}
+              for two sessions, edited photos and video, and a standard album for ₹46,500. Many
+              studios charge close to that for a single day, which is why our price is printed
+              openly on the{" "}
+              <Link href="/packages" className="font-semibold text-sv-orange hover:underline">
+                packages page
+              </Link>{" "}
+              instead of hidden behind a phone call. If you want candid coverage and{" "}
+              <Link href="/drone-wedding-coverage-chennai" className="font-semibold text-sv-orange hover:underline">
+                drone shots
+              </Link>
+              , Premium at ₹1,05,000 adds both. Planning the function before the wedding? We also
+              cover{" "}
+              <Link href="/engagement-photography-avadi" className="font-semibold text-sv-orange hover:underline">
+                engagement photography in Avadi
+              </Link>{" "}
+              from ₹13,500 for a single session.
+            </p>
+            <p className="mt-4 leading-relaxed text-sv-text">
+              Delivery is where local really matters. Your photos reach you within 2 days after
+              the event for selection, and your album is delivered within 15 days after you give
+              us the selection. If you want to see album samples or discuss corrections, you are
+              meeting a team from your own area, not chasing a studio across Chennai. Couples rate
+              us 4.8 on Google reviews. Send your date and venue on WhatsApp to 88387 52277, and we
+              will confirm availability before you pay any advance.
             </p>
           </Reveal>
         </div>

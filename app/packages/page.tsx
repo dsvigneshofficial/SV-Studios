@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import PackageCard from "@/components/PackageCard";
 import Reveal from "@/components/ui/Reveal";
+import Link from "next/link";
 import {
+  BreadcrumbSchema,
   FaqSection,
   InternalLinks,
   PageHero,
@@ -62,11 +64,27 @@ const faqs: FaqItem[] = [
     answer:
       "Traditional photography covers the stage, the rituals and family group photos, properly posed. Candid photography catches what happens in between: your mother's reaction, friends laughing, the small moments nobody posed for. Classic covers traditional photo and video. Premium and above add a candid team.",
   },
+  {
+    question: "What is included in the Classic package at ₹46,500?",
+    answer:
+      "Traditional photography and traditional videography for two sessions, edited photos, edited video and a standard album. It is the package most of our couples take because it covers the wedding and reception completely without paying for extras they may not need.",
+  },
+  {
+    question: "Can we add candid, drone or a pre-wedding shoot later?",
+    answer:
+      "Candid and drone are included in Premium and above, and the pre-wedding shoot is included in Luxury and Royal. If you have booked Classic and want to add something, message us before the wedding and we will confirm what can be added for your date and venue.",
+  },
+  {
+    question: "Do you charge extra for travel within Chennai?",
+    answer:
+      "Our regular areas are Avadi, Ambattur, Thirumullaivoyal, Pattabiram and Poonamallee, and we cover weddings across Chennai. Tell us your venue while booking and we will confirm travel clearly before any advance is paid.",
+  },
 ];
 
 export default function PackagesPage() {
   return (
     <SeoPageShell>
+      <BreadcrumbSchema name="Wedding Photography Packages in Chennai" path="/packages" />
       <PageHero
         eyebrow="Packages and prices"
         title={
@@ -100,6 +118,62 @@ export default function PackagesPage() {
           </div>
         </section>
       ))}
+
+
+      <section className="bg-sv-cream py-16 sm:py-24">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <Reveal>
+            <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
+              How booking and delivery <em className="italic text-sv-orange">actually work</em>
+            </h2>
+            <p className="mt-5 leading-relaxed text-sv-text">
+              First, send your wedding date and venue on WhatsApp to 88387 52277. We check whether
+              our team is free that day before talking about packages, because a price means
+              nothing if the date is gone. If the date is available, we suggest the smallest
+              package that honestly covers your events. A single-session wedding does not need a
+              two-session package, and we will say so. A small advance then blocks your date for
+              our team. No advance, no date block. That keeps it fair for every couple who asks.
+            </p>
+            <p className="mt-4 leading-relaxed text-sv-text">
+              On the wedding day, one SV Studios team handles photo and video together, so nobody
+              blocks anybody's shot during the muhurtham. We reach the venue early, check the hall
+              lighting, and plan camera positions before guests fill the stage area. Traditional
+              coverage records the rituals and family group photos in order. In Premium and above,
+              a candid team and{" "}
+              <Link href="/drone-wedding-coverage-chennai" className="font-semibold text-sv-orange hover:underline">
+                drone coverage
+              </Link>{" "}
+              are added for the in-between moments and aerial venue shots. Luxury and Royal also
+              include a{" "}
+              <Link href="/pre-wedding-shoot-chennai" className="font-semibold text-sv-orange hover:underline">
+                pre-wedding shoot
+              </Link>
+              , so your album starts before the wedding day itself.
+            </p>
+            <p className="mt-4 leading-relaxed text-sv-text">
+              After the event, the timeline is fixed. Your photos reach you within 2 days for
+              selection, while the wedding is still fresh and family is asking to see them. Once
+              you give us your selection, we design the album and deliver it within 15 days. The
+              edited video is delivered online for easy sharing. This is the part couples mention
+              most in our Google reviews, where we are rated 4.8: the price was clear before
+              booking, and the delivery happened when we said it would. If you are comparing
+              studios in Avadi or Chennai, compare those two things first, then the sample albums.
+            </p>
+            <p className="mt-4 leading-relaxed text-sv-text">
+              Not sure whether you need{" "}
+              <Link href="/wedding-videography-chennai" className="font-semibold text-sv-orange hover:underline">
+                wedding videography
+              </Link>{" "}
+              with your photography, or planning an{" "}
+              <Link href="/engagement-photography-avadi" className="font-semibold text-sv-orange hover:underline">
+                engagement in Avadi
+              </Link>{" "}
+              before the wedding? Read those pages, then message us your date. We would rather
+              answer ten questions on WhatsApp than sell you a package that does not fit.
+            </p>
+          </Reveal>
+        </div>
+      </section>
 
       <section className="bg-sv-charcoal py-16 text-sv-cream sm:py-20">
         <div className="mx-auto max-w-[900px] px-5 text-center sm:px-8">
