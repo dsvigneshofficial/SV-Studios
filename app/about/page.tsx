@@ -35,7 +35,7 @@ const faqs: FaqItem[] = [
   {
     question: "Where is SV Studios located?",
     answer:
-      "Tower-K, Mahindra Happinest, Paruthipattu, Avadi, Chennai 600071. We regularly shoot in Avadi, Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee and Anna Nagar, and take weddings across Chennai.",
+      "Tower-K, Mahindra Happinest, Paruthipattu, Avadi, Chennai 600071. Our nearby areas are Avadi, Chennai, Poonamallee and Porur, and we cover weddings across Tamil Nadu from our Avadi base. Travel terms are confirmed at booking.",
   },
   {
     question: "How long has SV Studios been operating?",
@@ -74,7 +74,7 @@ export default function AboutPage() {
             <em className="italic text-sv-orange">since 2017</em>
           </>
         }
-        intro="SV Studios is a wedding photography and videography team based in Paruthipattu, Avadi, Chennai. Our line is simple: Frames Your Forever. Clear prices on the page, one team for photo and video, and delivery you do not have to chase."
+        intro="SV Studios is a wedding photography and videography team based in Paruthipattu, Avadi, Chennai. Our line is simple: Frames Your Forever. Clear prices on the page, one team for photo and video, and delivery you do not have to chase. Our office is in Chennai and we cover weddings across Tamil Nadu."
       />
       <QuickAnswer text="SV Studios is a wedding photography and videography studio in Paruthipattu, Avadi, Chennai, operating since 2017 and rated 4.8 out of 5 from 37 Google reviews. Packages start at ₹13,500 for a single session; the most booked Classic two-session package with photo, video and album is ₹46,500. Photos are delivered in 2 days after the event and the album in 15 days after selection. Contact: WhatsApp +91 88387 52277." />
       <section className="bg-sv-cream py-16 sm:py-24">
@@ -93,7 +93,7 @@ export default function AboutPage() {
           <p>
             Our studio is in Avadi, and most of our weddings are in Avadi,
             Ambattur, Thirumullaivoyal, Pattabiram and Poonamallee, with
-            regular venues across Chennai including Anna Nagar. Being local
+            regular venues across Chennai including Anna Nagar, and travel across Tamil Nadu for booked weddings. Being based in Chennai
             means we know the halls, the light and the travel time, and couples
             can reach us easily after the wedding too.
           </p>

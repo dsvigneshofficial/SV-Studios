@@ -22,7 +22,7 @@ export default function Footer() {
               className="h-12 w-auto brightness-0 invert"
             />
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-sv-cream/60">
-              A wedding and celebration photography studio in Avadi, Chennai —
+              A wedding and celebration photography studio based in Avadi, Chennai, covering weddings across Tamil Nadu —
               capturing real people, emotions and stories with a cinematic,
               personal touch.
             </p>
@@ -63,6 +63,7 @@ export default function Footer() {
                 { label: "Wedding Photography Chennai", href: "/wedding-photography-chennai" },
                 { label: "Wedding Packages Chennai", href: "/wedding-photography-packages-chennai" },
                 { label: "Brahmin Wedding Photography", href: "/brahmin-wedding-photography-chennai" },
+                { label: "Wedding Photography Tamil Nadu", href: "/wedding-photography-tamil-nadu" },
               ].map((item) => (
                 <li key={item.href}>
                   <a
