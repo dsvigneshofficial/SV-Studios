@@ -52,6 +52,9 @@ export default function Footer() {
                 { label: "Candid Photography Chennai", href: "/candid-wedding-photography-chennai" },
                 { label: "Wedding Photographer Ambattur", href: "/wedding-photographer-ambattur" },
                 { label: "Wedding Photographer Pattabiram", href: "/wedding-photographer-pattabiram" },
+                { label: "Wedding Photographer Thirumullaivoyal", href: "/wedding-photographer-thirumullaivoyal" },
+                { label: "Wedding Photographer Poonamallee", href: "/wedding-photographer-poonamallee" },
+                { label: "Wedding Photographer Anna Nagar", href: "/wedding-photographer-anna-nagar" },
               ].map((item) => (
                 <li key={item.href}>
                   <a

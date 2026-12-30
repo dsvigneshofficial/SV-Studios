@@ -134,6 +134,9 @@ export function InternalLinks() {
     { href: "/candid-wedding-photography-chennai", label: "Candid wedding photography in Chennai" },
     { href: "/wedding-photographer-ambattur", label: "Wedding photographer in Ambattur" },
     { href: "/wedding-photographer-pattabiram", label: "Wedding photographer in Pattabiram" },
+    { href: "/wedding-photographer-thirumullaivoyal", label: "Wedding photographer in Thirumullaivoyal" },
+    { href: "/wedding-photographer-poonamallee", label: "Wedding photographer in Poonamallee" },
+    { href: "/wedding-photographer-anna-nagar", label: "Wedding photographer in Anna Nagar" },
   ];
   return (
     <section className="bg-sv-beige py-14">
