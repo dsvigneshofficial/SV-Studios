@@ -37,7 +37,7 @@ const homeFaqs: FaqItem[] = [
   {
     question: "Which areas do you cover?",
     answer:
-      "Our studio is in Paruthipattu, Avadi. We regularly shoot in Avadi, Ambattur, Thirumullaivoyal, Pattabiram and Poonamallee, and take weddings across Chennai. Share your venue and we will confirm travel before booking.",
+      "Our studio is in Paruthipattu, Avadi. Our nearby areas are Avadi, Chennai, Poonamallee and Porur, and we cover weddings across Tamil Nadu from our Avadi base. Share your venue and travel terms are confirmed at booking.",
   },
   {
     question: "What is the difference between traditional and candid photography?",
@@ -62,7 +62,7 @@ const homeFaqs: FaqItem[] = [
   {
     question: "Do you travel outside Chennai for weddings?",
     answer:
-      "Our regular areas are Avadi, Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee and Anna Nagar, and we cover weddings across Chennai. For venues outside Chennai, share the location on WhatsApp and we will confirm travel before booking.",
+      "Our office is in Avadi, Chennai, and our nearby areas include Poonamallee, Porur, Ambattur and Anna Nagar. We cover weddings across Tamil Nadu — Madurai, Coimbatore, Trichy, Salem and beyond. Share your venue on WhatsApp and travel terms are confirmed at booking.",
   },
   {
     question: "What types of wedding albums do you provide?",

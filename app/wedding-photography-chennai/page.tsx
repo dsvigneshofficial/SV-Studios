@@ -43,7 +43,7 @@ const faqs: FaqItem[] = [
   {
     question: "Which areas of Chennai do you cover?",
     answer:
-      "We are based in Avadi and regularly cover Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee and Anna Nagar, along with weddings across Chennai. If your venue is outside the city, send the location on WhatsApp and we will confirm travel before you pay anything.",
+      "We are based in Avadi and regularly cover Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee, Porur and Anna Nagar, along with weddings across Chennai. Our service area is all of Tamil Nadu, so if your venue is in Madurai, Coimbatore, Trichy or anywhere else in the state, send the location on WhatsApp and travel terms are confirmed at booking.",
   },
   {
     question: "How fast will we get our photos and album?",
@@ -96,10 +96,10 @@ export default function WeddingPhotographyChennaiPage() {
         <div className="mx-auto max-w-[900px] px-5 sm:px-8">
           <Reveal>
             <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
-              Based in Avadi, <em className="italic text-sv-orange">shooting across Chennai</em>
+              Based in Avadi, <em className="italic text-sv-orange">shooting across Tamil Nadu</em>
             </h2>
               <p className="mt-5 leading-relaxed text-sv-text">
-                Our studio is at Tower-K, Mahindra Happinest, Paruthipattu, Avadi. From there we cover Ambattur, Thirumullaivoyal, Pattabiram and Poonamallee almost every wedding season, and we travel into Anna Nagar and the rest of Chennai for booked dates. Being local matters in a practical way: we know the halls, we know how the light falls in them at 7 in the morning, and we reach on time even when Chennai traffic does what Chennai traffic does.
+                Our studio is at Tower-K, Mahindra Happinest, Paruthipattu, Avadi. From there we cover Ambattur, Thirumullaivoyal, Pattabiram and Poonamallee almost every wedding season, and we travel into Anna Nagar and the rest of Chennai for booked dates. Chennai is our base, not our boundary: we cover weddings across Tamil Nadu, from Kanchipuram and Vellore to Madurai, Coimbatore, Trichy, Salem, Thanjavur and Tirunelveli, with travel terms confirmed at booking. Being local matters in a practical way: we know the halls, we know how the light falls in them at 7 in the morning, and we reach on time even when Chennai traffic does what Chennai traffic does.
               </p>
               <p className="mt-4 leading-relaxed text-sv-text">
                 Since 2017 we have covered Tamil Hindu weddings, Christian weddings, Muslim nikahs and simple registered celebrations followed by a reception. Each one runs differently. A Brahmin muhurtham can be over before breakfast, a Christian wedding needs quiet coverage inside the church, and a reception is mostly about family groups and stage portraits done fast so guests are not kept waiting. Tell us your venue and timing on WhatsApp and we will tell you plainly how many sessions you need, instead of selling you the biggest package by default.
@@ -176,7 +176,7 @@ export default function WeddingPhotographyChennaiPage() {
                     "Premium ₹1,05,000 with candid and drone",
                     "Photos in 2 days, album in 15 days after selection",
                     "Since 2017, rated 4.8 from 37 Google reviews",
-                    "Based in Avadi, covering weddings across Chennai",
+                    "Based in Avadi, Chennai — covering weddings across Tamil Nadu",
                   ]}
                 />
               </div>
@@ -185,7 +185,7 @@ export default function WeddingPhotographyChennaiPage() {
                 <Link href="/packages" className="font-semibold text-sv-orange hover:underline">
                   packages page
                 </Link>
-                . Based in Paruthipattu, Avadi, covering Chennai.
+                . Based in Paruthipattu, Avadi, Chennai, covering weddings across Tamil Nadu.
               </p>
             </div>
           </Reveal>

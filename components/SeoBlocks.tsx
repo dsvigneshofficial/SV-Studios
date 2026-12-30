@@ -157,6 +157,7 @@ export function InternalLinks() {
     { href: "/wedding-photography-chennai", label: "Wedding photography in Chennai" },
     { href: "/wedding-photography-packages-chennai", label: "Wedding photography packages in Chennai" },
     { href: "/brahmin-wedding-photography-chennai", label: "Brahmin wedding photography in Chennai" },
+    { href: "/wedding-photography-tamil-nadu", label: "Wedding photography across Tamil Nadu" },
   ];
   return (
     <section className="bg-sv-beige py-14">
