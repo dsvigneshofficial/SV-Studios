@@ -48,6 +48,7 @@ export default function Footer() {
               ))}
               {[
                 { label: "Packages & Prices", href: "/packages" },
+                { label: "About SV Studios", href: "/about" },
                 { label: "Wedding Photography Avadi", href: "/wedding-photography-avadi" },
                 { label: "Candid Photography Chennai", href: "/candid-wedding-photography-chennai" },
                 { label: "Wedding Photographer Ambattur", href: "/wedding-photographer-ambattur" },
