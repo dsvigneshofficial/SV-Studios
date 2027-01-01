@@ -156,6 +156,7 @@ export function InternalLinks() {
     { href: "/drone-wedding-coverage-chennai", label: "Drone wedding coverage in Chennai" },
     { href: "/wedding-photography-chennai", label: "Wedding photography in Chennai" },
     { href: "/wedding-photography-packages-chennai", label: "Wedding photography packages in Chennai" },
+    { href: "/wedding-photography-cost-chennai", label: "Wedding photography cost in Chennai" },
     { href: "/brahmin-wedding-photography-chennai", label: "Brahmin wedding photography in Chennai" },
     { href: "/wedding-photography-tamil-nadu", label: "Wedding photography across Tamil Nadu" },
   ];

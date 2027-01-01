@@ -11,6 +11,7 @@ import Footer from "@/components/Footer";
 import SectionRail from "@/components/ui/SectionRail";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import Link from "next/link";
 import { FaqSection, type FaqItem } from "@/components/SeoBlocks";
 
 const homeFaqs: FaqItem[] = [
@@ -104,6 +105,20 @@ export default function HomePage() {
         <Packages />
         <Gallery />
         <Testimonials />
+        <section className="bg-sv-cream py-16">
+          <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+            <h2 className="font-display text-4xl text-sv-charcoal">Wedding photography in Chennai, priced plainly</h2>
+            <p className="mt-5 leading-relaxed text-sv-text">
+              Based in Avadi since 2017, SV Studios covers{" "}
+              <Link href="/wedding-photography-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography in Chennai</Link>{" "}
+              and across Tamil Nadu. Classic is ₹46,500 for two sessions with photo, video and album, photos in 2 days and album in 15 days after selection. See{" "}
+              <Link href="/candid-wedding-photography-chennai" className="font-semibold text-sv-orange hover:underline">candid wedding photography in Chennai</Link>,{" "}
+              <Link href="/wedding-photography-cost-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography cost in Chennai</Link>{" "}
+              and{" "}
+              <Link href="/wedding-photography-packages-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography packages in Chennai</Link>.
+            </p>
+          </div>
+        </section>
         <FaqSection items={homeFaqs} />
         <ContactCTA />
         <SocialFollow />

@@ -194,6 +194,14 @@ export default function PackagesPage() {
         </div>
       </section>
 
+      <section className="bg-sv-cream py-16">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <h2 className="font-display text-4xl text-sv-charcoal">Comparing wedding photography prices in Chennai?</h2>
+          <p className="mt-5 leading-relaxed text-sv-text">
+            Read our <Link href="/wedding-photography-cost-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography cost guide for Chennai</Link> for all eight package prices in one table, what pushes a quote up or down, and public price ranges from bigger studios. Then see <Link href="/wedding-photography-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography in Chennai</Link> and <Link href="/candid-wedding-photography-chennai" className="font-semibold text-sv-orange hover:underline">candid wedding photography in Chennai</Link> before you decide.
+          </p>
+        </div>
+      </section>
       <FaqSection items={faqs} />
       <InternalLinks />
     </SeoPageShell>
