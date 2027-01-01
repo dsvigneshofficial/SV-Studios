@@ -60,6 +60,21 @@ const faqs: FaqItem[] = [
     answer:
       "Send your date and venue on WhatsApp to 88387 52277. We confirm availability first, then the package and advance. Your date is blocked only after the advance, so please do not wait if your muhurtham date is a popular one.",
   },
+  {
+    question: "Why is SV Studios cheaper than other Chennai wedding photographers?",
+    answer:
+      "We are based in Avadi, we keep our team small, and we do not pay for a big showroom or heavy advertising. Public listings for well-known Chennai studios commonly start around ₹85,000 to ₹1,65,000 for two-day coverage. Our Classic is ₹46,500 for two sessions because our costs are lower, not because the album or video is removed. This is our best price, and we never compromise on quality to go below it.",
+  },
+  {
+    question: "What should we ask any wedding photographer in Chennai before paying advance?",
+    answer:
+      "Ask five things in writing: how many sessions and hours are covered, whether photo and video are separate people, when you will see the photos, when the album will be delivered after selection, and what happens if a camera or team member fails on the day. With SV Studios the answers are printed on this page: photos in 2 days, album in 15 days after selection, and one team responsible for both photo and video.",
+  },
+  {
+    question: "Do you cover early morning muhurtham and evening reception on the same day?",
+    answer:
+      "Yes, that is exactly what our two-session packages are built for. The team covers the morning muhurtham, takes a break, and returns for the evening reception. If your engagement is on a separate day, tell us on WhatsApp and we will plan the sessions around your actual schedule instead of forcing a standard package.",
+  },
 ];
 
 export default function WeddingPhotographyChennaiPage() {
@@ -144,6 +159,64 @@ export default function WeddingPhotographyChennaiPage() {
               </p>
               <p className="mt-4 leading-relaxed text-sv-text">
                 Compare the full list on our packages page, and look at candid examples on the candid wedding photography page if that style matters to you. If you are near us, the Avadi, Ambattur, Pattabiram, Thirumullaivoyal, Poonamallee and Anna Nagar pages explain local coverage. Then send one WhatsApp message with your date. We reply with availability and the exact package we recommend for your event, nothing more.
+              </p>
+          </Reveal>
+        </div>
+      </section>
+
+
+      <section className="bg-sv-cream py-16 sm:py-24">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <Reveal>
+            <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
+              What wedding photography in Chennai <em className="italic text-sv-orange">actually costs</em>
+            </h2>
+              <p className="mt-5 leading-relaxed text-sv-text">
+                Search for wedding photography in Chennai and you will see prices from ₹30,000 to more than ₹3,00,000 for what sounds like the same thing. It is not the same thing. A single photographer for one session with only soft copies is a different product from two sessions with photo, video, edited files and a printed album. That is why comparing only the headline number misleads couples every wedding season.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                Public listings for popular Chennai studios commonly put two-day wedding coverage around ₹85,000 to ₹1,65,000, and premium candid teams go higher. Our Classic package is ₹46,500 for two sessions with traditional photography, traditional videography, edited photos and video, and a standard album. We can hold that price because we are based in Avadi, our team is compact, and couples find us through Google, referrals and our own website instead of expensive advertising that you end up paying for.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                If you want the full picture before deciding, read our <Link href="/wedding-photography-cost-chennai" className="font-semibold text-sv-orange hover:underline">wedding photography cost guide for Chennai</Link>. It lists all eight SV Studios packages with prices, explains what pushes a quote up or down, and shows the public price ranges of bigger studios, labelled as public listings, so you can compare fairly. Then look at <Link href="/candid-wedding-photography-chennai" className="font-semibold text-sv-orange hover:underline">candid wedding photography in Chennai</Link> if unposed moments matter to you.
+              </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="bg-sv-beige py-16 sm:py-24">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <Reveal>
+            <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
+              Chennai weddings we cover, <em className="italic text-sv-orange">hall by hall</em>
+            </h2>
+              <p className="mt-5 leading-relaxed text-sv-text">
+                A wedding in a kalyana mandapam in Ambattur runs differently from a reception in Anna Nagar or a church wedding near Avadi. Morning muhurthams start early, stages get crowded, and family group photos have to move fast before guests leave for lunch. Since 2017 we have planned coverage around those realities: who stands where during the thaali moment, when to pull the couple away for portraits, and how to finish family groups without making elders wait in the heat.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                Our nearby areas are Avadi, Ambattur, Thirumullaivoyal, Pattabiram, Poonamallee, Porur and Anna Nagar, and we cover weddings across Chennai and all of Tamil Nadu from our Avadi base. If your venue is in Kanchipuram, Vellore, Madurai, Coimbatore or Trichy, send the location on WhatsApp and travel terms are confirmed at booking, in writing, before any advance.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                We shoot Tamil Hindu weddings, Brahmin weddings with early muhurtham rituals, Christian weddings and Muslim nikahs. Each has moments that cannot be repeated. Tell us your ceremony type and timing, and we will tell you honestly whether one session is enough or whether two sessions will save you stress on the day.
+              </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="bg-sv-cream py-16 sm:py-24">
+        <div className="mx-auto max-w-[900px] px-5 sm:px-8">
+          <Reveal>
+            <h2 className="font-display text-4xl text-sv-charcoal sm:text-5xl">
+              How booking works, <em className="italic text-sv-orange">step by step</em>
+            </h2>
+              <p className="mt-5 leading-relaxed text-sv-text">
+                Send your date and venue on WhatsApp to 88387 52277. We check availability first. If the date is free, we confirm the package that fits your sessions and the advance that blocks the date. No advance, no date block, so nobody is left guessing and we never double-book a muhurtham date.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                Before the wedding, we confirm timings, venue, ceremony type and the family members who must be in group photos. On the day, one SV Studios team handles photo and video together, so positions on stage are planned instead of improvised. After the event, your photos reach you within 2 days for selection, and the album is delivered within 15 days after you give us that selection. The edited video is delivered online.
+              </p>
+              <p className="mt-4 leading-relaxed text-sv-text">
+                Couples rate us 4.8 out of 5 from 37 Google reviews. That is not a thousand reviews, and we will not pretend otherwise. It is 37 families, most of whom mention the same two things: a calm team on the day, and delivery when promised. For a wedding, those two things matter more than a fancy office.
               </p>
           </Reveal>
         </div>
